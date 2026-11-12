@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repository": "Sushant-Nemade/gitpulse",
   "source_sha": "99ab776b205972d320e242a2d8d1908595ac1148",
-  "berlin_date": "2026-11-05",
-  "run_id": "42085593824",
+  "berlin_date": "2026-11-12",
+  "run_id": "43282938284",
   "status": "no-safe-change",
   "stages": [
     {
@@ -22,7 +22,7 @@
         "skipped": 0,
         "passed": 20
       },
-      "evidence_sha256": "49131b7315022c80a65be9850f86d1440056036999318e425af0ae95d32a3a00"
+      "evidence_sha256": "7c88f08cbb7f8677ea42f3845ad8b47384ad3e07a0ad2909d4ec24c822943f3f"
     },
     {
       "name": "baseline-integration",
@@ -40,7 +40,7 @@
         "skipped": 0,
         "passed": 6
       },
-      "evidence_sha256": "54e6efcfb00cdada2ab69b253297dcf4796439982660c3b0426da4a17e52a8ee"
+      "evidence_sha256": "d5ef17853af9afdc4ee3a514042bb040bcddc11d9cc513c44e99ba23bcd97428"
     }
   ],
   "model": {
@@ -70,10 +70,10 @@
     "errors": 0,
     "skipped": 0,
     "concurrency": 1,
-    "duration_seconds": 9.509361373000004,
-    "cpu_process_seconds": 9.9076738,
-    "journey_p95_ms": 8.74057055001316,
-    "journey_p99_ms": 10.071424629998944,
+    "duration_seconds": 8.119539270000004,
+    "cpu_process_seconds": 8.403598783000001,
+    "journey_p95_ms": 8.01074244999569,
+    "journey_p99_ms": 10.008371079997573,
     "http_request_count": null,
     "limitations": "Serial repeated regression journeys, NOT simultaneous users/browsers or a production capacity SLA. Test-defined mocks/fixtures remain in effect. HTTP requests are not independently counted.",
     "passed": true
@@ -105,8 +105,8 @@
     "response_bytes": 1092
   },
   "detail": "The `__post_init__` method does not check if the `login` attribute is a string.",
-  "duration_seconds": 345.034106586,
-  "generated_at_utc": "2026-11-05T18:40:59.604611+00:00",
-  "published_at_utc": "2026-11-05T18:41:19.740324+00:00",
-  "run_url": "https://github.com/Sushant-Nemade/gitpulse/actions/runs/42085593824"
+  "duration_seconds": 320.496618797,
+  "generated_at_utc": "2026-11-12T18:49:59.274886+00:00",
+  "published_at_utc": "2026-11-12T18:50:21.436479+00:00",
+  "run_url": "https://github.com/Sushant-Nemade/gitpulse/actions/runs/43282938284"
 }
