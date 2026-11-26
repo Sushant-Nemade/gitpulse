@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "repository": "Sushant-Nemade/gitpulse",
+  "source_sha": "99ab776b205972d320e242a2d8d1908595ac1148",
+  "berlin_date": "2026-11-26",
+  "run_id": "45887992206",
+  "status": "no-safe-change",
+  "stages": [
+    {
+      "name": "baseline-unit-and-integration",
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "tests"
+      ],
+      "exit_code": 0,
+      "junit": {
+        "cases": 20,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 20
+      },
+      "evidence_sha256": "9ee45ee2acaab3b06f11be715e96aff50b0029a47daf9e9255910bd245d394ec"
+    },
+    {
+      "name": "baseline-integration",
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "tests/test_api.py"
+      ],
+      "exit_code": 0,
+      "junit": {
+        "cases": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 6
+      },
+      "evidence_sha256": "bd6b973ebd774366241b409c5bd3c6162cf003b94928970769a4c16cc7276c75"
+    }
+  ],
+  "model": {
+    "name": "Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+    "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+    "license": "Apache-2.0",
+    "paid_api_requests": 0
+  },
+  "policy": {
+    "human_merge_required": false,
+    "automatic_production_merge": true,
+    "max_repairs": 2,
+    "max_generation_calls": 7,
+    "per_call_token_limit": 1700,
+    "max_pipeline_seconds": 2700,
+    "independent_ci_required": true
+  },
+  "load": {
+    "repository": "Sushant-Nemade/gitpulse",
+    "scope": "Owned local regression journeys; Docker network isolation is enforced by the controller, not this script",
+    "profile": "authenticated local state and health API",
+    "node": "tests/test_api.py::ApiTests::test_authenticated_state_and_public_health",
+    "requested_workflows": 1000,
+    "observed": 1000,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "concurrency": 1,
+    "duration_seconds": 6.869694838000001,
+    "cpu_process_seconds": 7.257138235999999,
+    "journey_p95_ms": 6.411469799998315,
+    "journey_p99_ms": 7.507225439993448,
+    "http_request_count": null,
+    "limitations": "Serial repeated regression journeys, NOT simultaneous users/browsers or a production capacity SLA. Test-defined mocks/fixtures remain in effect. HTTP requests are not independently counted.",
+    "passed": true
+  },
+  "planning": {
+    "decision": {
+      "status": "candidate",
+      "summary": "The `__post_init__` method does not check if the `login` attribute is a string."
+    },
+    "provenance": {
+      "role": "planning",
+      "engine": "llama.cpp CPU, no-network container",
+      "max_output_tokens": 1700,
+      "model_repository": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+      "model_revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+      "model_sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+      "response_sha256": "c2bb5e03ae0e1e3d92ee725a8dfc091422a04b12852778021a11ea22d19ca461",
+      "response_bytes": 141
+    }
+  },
+  "author": {
+    "role": "author",
+    "engine": "llama.cpp CPU, no-network container",
+    "max_output_tokens": 1700,
+    "model_repository": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "model_revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+    "model_sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+    "response_sha256": "a35fa254d78490a2084170fad143e314e02ddfa1ce979f3c3a41833a847edac2",
+    "response_bytes": 1092
+  },
+  "detail": "The `__post_init__` method does not check if the `login` attribute is a string.",
+  "duration_seconds": 256.038600244,
+  "generated_at_utc": "2026-11-26T20:06:31.482567+00:00",
+  "published_at_utc": "2026-11-26T20:06:45.830758+00:00",
+  "run_url": "https://github.com/Sushant-Nemade/gitpulse/actions/runs/45887992206"
+}
